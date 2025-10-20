@@ -95,14 +95,6 @@ python src/predict.py --model model.pkl --input "Your complaint text here"
 ## **Author**
 
 **Sevanth Hejay T Nayak**
-MCA B Sec 
-Kaibur Assignement Purpose Only
 
-```
 
----
-
- 
-
-Do you want me to do that?
 ```
