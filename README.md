@@ -9,7 +9,7 @@ This project is a **text classification system** that classifies consumer compla
 
 ## **Project Structure**
 
-```
+
 
 kaiburr-task5-text-classification/
 ├── consumer_complaints.csv       # CSV dataset
@@ -97,4 +97,3 @@ python src/predict.py --model model.pkl --input "Your complaint text here"
 **Sevanth Hejay T Nayak**
 
 
-```
